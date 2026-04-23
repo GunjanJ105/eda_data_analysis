@@ -1,0 +1,2 @@
+df.groupby('Date')['Sales'].sum().plot()
+plt.savefig('../visuals/sales_trend.png')
